@@ -1,0 +1,6 @@
+*        @geobelx
+*.js     @geobelx
+New-Item -ItemType Directory -Force .github | Out-Null
+@"
+*        @geobelx
+*.js     @geobelx
